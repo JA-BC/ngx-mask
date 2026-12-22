@@ -1,5 +1,67 @@
 # Changelog
 
+## [22.4.0](https://github.com/JA-BC/ngx-mask/compare/v22.3.2...v22.4.0) (2026-12-22)
+
+
+### Feature
+
+* **mask:** align runtime mask switches with fresh mounts and keep forms pristine ([#1743](https://github.com/JA-BC/ngx-mask/issues/1743)) ([63155ee](https://github.com/JA-BC/ngx-mask/commit/63155ee405facfc440ab9c62a9a6c831340622e5)), closes [#1701](https://github.com/JA-BC/ngx-mask/issues/1701) [#1700](https://github.com/JA-BC/ngx-mask/issues/1700) [#1695](https://github.com/JA-BC/ngx-mask/issues/1695)
+
+
+### Fix
+
+* **directive:** keep [(value)] bound value with showMaskTyped ([#1680](https://github.com/JA-BC/ngx-mask/issues/1680)) ([b6948e3](https://github.com/JA-BC/ngx-mask/commit/b6948e325319add7d82b30ab2cedecc589c4f031)), closes [#1671](https://github.com/JA-BC/ngx-mask/issues/1671)
+* **mask:** allow . _ - + in email mask local part ([#1679](https://github.com/JA-BC/ngx-mask/issues/1679)) ([b228f7b](https://github.com/JA-BC/ngx-mask/commit/b228f7b1e3a54f3d6dd8228a8306d9d8f5129e98)), closes [#1668](https://github.com/JA-BC/ngx-mask/issues/1668)
+* **mask:** apply bulk date and kcp inserts like typed keystrokes ([#1764](https://github.com/JA-BC/ngx-mask/issues/1764)) ([1c84820](https://github.com/JA-BC/ngx-mask/commit/1c84820fc29bf04dd0b28c8bd02ce0255cd946e9))
+* **mask:** correct date slot overwrite, prefixed delete and kcp range checks ([#1740](https://github.com/JA-BC/ngx-mask/issues/1740)) ([72375b4](https://github.com/JA-BC/ngx-mask/commit/72375b4dfd72bf7665b6e3c8f7a78ea6e71b4a87))
+* **mask:** echo normalised initial outputTransformFn value in all forms ([#1760](https://github.com/JA-BC/ngx-mask/issues/1760)) ([4101443](https://github.com/JA-BC/ngx-mask/commit/4101443ca8b3a962f0dd681ab4f6b09afb99cf9e))
+* **mask:** emit the value retyped after clearing under showMaskTyped ([#1678](https://github.com/JA-BC/ngx-mask/issues/1678)) ([80d7344](https://github.com/JA-BC/ngx-mask/commit/80d73442b6c20b1370df7330178b4f39fbeced8b)), closes [#1677](https://github.com/JA-BC/ngx-mask/issues/1677)
+* **mask:** handle keyless edits, paste caret and hidden-input paste ([#1742](https://github.com/JA-BC/ngx-mask/issues/1742)) ([a2eac13](https://github.com/JA-BC/ngx-mask/commit/a2eac131485d2eba485dce11aa8314a87bd282c7)), closes [#1709](https://github.com/JA-BC/ngx-mask/issues/1709) [#1703](https://github.com/JA-BC/ngx-mask/issues/1703) [#1702](https://github.com/JA-BC/ngx-mask/issues/1702)
+* **mask:** honour global config and fix validation side effects ([#1687](https://github.com/JA-BC/ngx-mask/issues/1687)) ([2030713](https://github.com/JA-BC/ngx-mask/commit/20307134c33f92d119fce3e83e558bcdfc381161))
+* **mask:** ignore a thousand separator that contains a digit ([6cf10d4](https://github.com/JA-BC/ngx-mask/commit/6cf10d49a03511adf7e817119078611f65909524))
+* **mask:** keep a comma decimal string valid when leadZero pads it ([6cf10d4](https://github.com/JA-BC/ngx-mask/commit/6cf10d49a03511adf7e817119078611f65909524))
+* **mask:** keep a user edit over a pending leadZero normalisation ([6cf10d4](https://github.com/JA-BC/ngx-mask/commit/6cf10d49a03511adf7e817119078611f65909524))
+* **mask:** keep caret, suffix and hidden value on input edits ([#1761](https://github.com/JA-BC/ngx-mask/issues/1761)) ([6e0dcd4](https://github.com/JA-BC/ngx-mask/commit/6e0dcd43654433a5a30b358176f33ddbcd26c2e9))
+* **mask:** keep digits of written values with mixed separator markers ([#1755](https://github.com/JA-BC/ngx-mask/issues/1755)) ([0e5ef83](https://github.com/JA-BC/ngx-mask/commit/0e5ef83379fb54a9925f6ef8f8106d0dc709d031)), closes [#1745](https://github.com/JA-BC/ngx-mask/issues/1745)
+* **mask:** keep prefix and suffix intact on keepCharacterPositions edits ([#1741](https://github.com/JA-BC/ngx-mask/issues/1741)) ([617479a](https://github.com/JA-BC/ngx-mask/commit/617479a86005720bb394228eca7cd36a561d87ff))
+* **mask:** keep prefix, suffix and the display intact on keepCharacterPositions selection edits ([0519667](https://github.com/JA-BC/ngx-mask/commit/05196673d347fc94dbffa0201042647b068fdf5b))
+* **mask:** keep programmatic writes and separator changes from dirtying the form ([6cf10d4](https://github.com/JA-BC/ngx-mask/commit/6cf10d49a03511adf7e817119078611f65909524))
+* **mask:** keep the decimal point when switching a separator mask to no mask ([03f2e39](https://github.com/JA-BC/ngx-mask/commit/03f2e393f74446349cd2584daa6ccf02dc73effc))
+* **mask:** keep the hidden-input model when a bulk insertion replaces the value ([03f2e39](https://github.com/JA-BC/ngx-mask/commit/03f2e393f74446349cd2584daa6ccf02dc73effc))
+* **mask:** keep the input in sync when setValue runs inside valueChanges ([#1691](https://github.com/JA-BC/ngx-mask/issues/1691)) ([6cf10d4](https://github.com/JA-BC/ngx-mask/commit/6cf10d49a03511adf7e817119078611f65909524))
+* **mask:** keep the number, sign, prefix and suffix when separators change ([6cf10d4](https://github.com/JA-BC/ngx-mask/commit/6cf10d49a03511adf7e817119078611f65909524))
+* **mask:** keep the typed decimal marker and caret in separator masks ([#1736](https://github.com/JA-BC/ngx-mask/issues/1736)) ([70d189c](https://github.com/JA-BC/ngx-mask/commit/70d189c23b0a312915620a994d747486632e59bc)), closes [#1726](https://github.com/JA-BC/ngx-mask/issues/1726) [#1720](https://github.com/JA-BC/ngx-mask/issues/1720)
+* **mask:** let Backspace and Delete reach the digits next to separators, prefixes and suffixes ([10438af](https://github.com/JA-BC/ngx-mask/commit/10438af74fb4ff3695830a65a87fc03d58c01c77))
+* **mask:** overwrite instead of shifting when typing into a complete date ([6dceada](https://github.com/JA-BC/ngx-mask/commit/6dceada99016c2af69bf51ecc945d65456baea84))
+* **mask:** pad out-of-range hours and months and never produce a 00 day or month ([eb863d0](https://github.com/JA-BC/ngx-mask/commit/eb863d0710491b35452f950980b1ec2044f258ed))
+* **mask:** parse a date inserted in one edit or pasted into a year-first mask ([03f2e39](https://github.com/JA-BC/ngx-mask/commit/03f2e393f74446349cd2584daa6ccf02dc73effc))
+* **mask:** phase f follow-ups — form echo, stale validators, separators, docs ([#1690](https://github.com/JA-BC/ngx-mask/issues/1690)) ([bc218d0](https://github.com/JA-BC/ngx-mask/commit/bc218d0fcf5d960c754dbfb7c2591dc5faed5ba4))
+* **mask:** place the caret at the end after a multi-character insertion at the end of the value ([03f2e39](https://github.com/JA-BC/ngx-mask/commit/03f2e393f74446349cd2584daa6ccf02dc73effc))
+* **mask:** place the caret correctly on click when special characters contain letters ([b217fad](https://github.com/JA-BC/ngx-mask/commit/b217fad0f14e68d856f194254f01da372485fadc))
+* **mask:** re-derive special characters and decimal marker when mask inputs change at runtime ([03f2e39](https://github.com/JA-BC/ngx-mask/commit/03f2e393f74446349cd2584daa6ccf02dc73effc))
+* **mask:** read strings written in the display format of the separators ([6cf10d4](https://github.com/JA-BC/ngx-mask/commit/6cf10d49a03511adf7e817119078611f65909524))
+* **mask:** show the value a subscriber writes while the user types ([6cf10d4](https://github.com/JA-BC/ngx-mask/commit/6cf10d49a03511adf7e817119078611f65909524))
+* **mask:** stop shifting the caret past a one-character prefix that is still in the value ([#1737](https://github.com/JA-BC/ngx-mask/issues/1737)) ([6764934](https://github.com/JA-BC/ngx-mask/commit/67649342c7c96c776839877def48f6b5c91a7334)), closes [#1719](https://github.com/JA-BC/ngx-mask/issues/1719) [#1710](https://github.com/JA-BC/ngx-mask/issues/1710)
+* **mask:** strip symbol thousand separators from the model value ([6cf10d4](https://github.com/JA-BC/ngx-mask/commit/6cf10d49a03511adf7e817119078611f65909524))
+* **mask:** type bulk date inserts and reject out-of-range kcp pastes ([#1757](https://github.com/JA-BC/ngx-mask/issues/1757)) ([cfcc562](https://github.com/JA-BC/ngx-mask/commit/cfcc5626139c077e80ffdb035da72a72152448e9)), closes [#1747](https://github.com/JA-BC/ngx-mask/issues/1747) [#1748](https://github.com/JA-BC/ngx-mask/issues/1748) [#1763](https://github.com/JA-BC/ngx-mask/issues/1763)
+* **mask:** type through a star thousand separator ([6cf10d4](https://github.com/JA-BC/ngx-mask/commit/6cf10d49a03511adf7e817119078611f65909524))
+* **pipe:** stop mask pipe from leaking config between calls ([#1670](https://github.com/JA-BC/ngx-mask/issues/1670)) ([221ac5d](https://github.com/JA-BC/ngx-mask/commit/221ac5dc3a773ddad19f55e5dffdb0c7d8679016))
+
+
+### Performance
+
+* **mask:** defer render work safely and skip redundant work per keystroke ([#1689](https://github.com/JA-BC/ngx-mask/issues/1689)) ([c5053e0](https://github.com/JA-BC/ngx-mask/commit/c5053e093a660ec7499d158b7ff2baf6395e4156))
+
+
+### Refactor
+
+* **mask:** extract keep-character-positions and date overflow into pure functions ([6ad1a7c](https://github.com/JA-BC/ngx-mask/commit/6ad1a7cda346a258a7bea9c88b20369a79257124))
+* **mask:** remove dead code and move host listeners into host metadata ([62180b4](https://github.com/JA-BC/ngx-mask/commit/62180b4fd7a3e0058a3e82d6d14209c20d324037))
+* **mask:** remove public NgxMaskApplierService.customPattern (use the patterns input or provideNgxMask({ patterns })) ([62180b4](https://github.com/JA-BC/ngx-mask/commit/62180b4fd7a3e0058a3e82d6d14209c20d324037))
+* **mask:** remove unused public NgxMaskApplierService.showKeepCharacterExp ([62180b4](https://github.com/JA-BC/ngx-mask/commit/62180b4fd7a3e0058a3e82d6d14209c20d324037))
+* **mask:** remove unused public NgxMaskService.maskExpressionArray ([62180b4](https://github.com/JA-BC/ngx-mask/commit/62180b4fd7a3e0058a3e82d6d14209c20d324037))
+* **mask:** share regexp escaping and digit helpers, table-drive input mirrors ([b217fad](https://github.com/JA-BC/ngx-mask/commit/b217fad0f14e68d856f194254f01da372485fadc))
+
 ## [22.3.2](https://github.com/NepipenkoIgor/ngx-mask/compare/v22.3.1...v22.3.2) (2026-11-23)
 
 
